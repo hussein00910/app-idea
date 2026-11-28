@@ -1,0 +1,6 @@
+{
+  "name": "مسار المحترف — بناء التطبيقات باحتراف",
+  "description": "دليل عملي تفاعلي ومختصر لتعلم بناء التطبيقات البرمجية بأسلوب المحترفين من الفكرة وحتى الإطلاق.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
